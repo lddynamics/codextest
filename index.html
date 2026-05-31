@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paws & Polish | Friendly Pet Grooming</title>
+  <meta name="description" content="Book gentle, playful pet grooming for dogs and cats at Paws & Polish. Baths, trims, nail care, and tidy-up packages.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            skytrust: '#0EA5E9',
+            skysoft: '#38BDF8',
+            suncta: '#F97316',
+            ink: '#0C4A6E',
+            mist: '#F0F9FF',
+            mint: '#B8F7D4',
+            lemon: '#FFE9A8'
+          },
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            body: ['Nunito', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(12, 74, 110, 0.14)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Nunito', sans-serif; }
+    .fur-texture {
+      background:
+        radial-gradient(circle at 16% 18%, rgba(255,255,255,.85) 0 10px, transparent 11px),
+        radial-gradient(circle at 80% 10%, rgba(255,233,168,.85) 0 16px, transparent 17px),
+        radial-gradient(circle at 70% 82%, rgba(184,247,212,.8) 0 18px, transparent 19px),
+        linear-gradient(135deg, #F0F9FF 0%, #E0F7FF 48%, #FFF7DC 100%);
+    }
+    .paw-pattern {
+      background-image:
+        radial-gradient(circle at 20px 20px, rgba(14,165,233,.12) 0 5px, transparent 6px),
+        radial-gradient(circle at 40px 34px, rgba(249,115,22,.12) 0 4px, transparent 5px);
+      background-size: 72px 72px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-mist text-ink antialiased">
+  <header class="fixed left-4 right-4 top-4 z-50">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between rounded-[8px] border border-white/80 bg-white/90 px-4 py-3 shadow-soft backdrop-blur md:px-6" aria-label="Main navigation">
+      <a href="#" class="flex items-center gap-3 font-display text-xl font-bold text-ink" aria-label="Paws and Polish home">
+        <span class="grid h-10 w-10 place-items-center rounded-[8px] bg-skytrust text-white">
+          <svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="4" r="2"></circle><circle cx="18" cy="8" r="2"></circle><circle cx="20" cy="16" r="2"></circle><path d="M9 10a5 5 0 0 1 7 7l-3 3a4 4 0 0 1-6-6z"></path>
+          </svg>
+        </span>
+        Paws & Polish
+      </a>
+      <div class="hidden items-center gap-7 text-sm font-extrabold text-ink/80 md:flex">
+        <a class="transition-colors hover:text-suncta focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-suncta" href="#services">Services</a>
+        <a class="transition-colors hover:text-suncta focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-suncta" href="#reviews">Reviews</a>
+        <a class="transition-colors hover:text-suncta focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-suncta" href="#booking">Booking</a>
+      </div>
+      <a href="#booking" class="inline-flex cursor-pointer items-center gap-2 rounded-[8px] bg-suncta px-4 py-2.5 text-sm font-extrabold text-white shadow-lg shadow-orange-500/20 transition-colors duration-200 hover:bg-orange-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-suncta">
+        Book now
+        <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="fur-texture paw-pattern min-h-screen px-4 pb-16 pt-32 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.03fr_.97fr]">
+        <div>
+          <div class="mb-6 inline-flex items-center gap-2 rounded-[8px] border border-skytrust/20 bg-white/80 px-3 py-2 text-sm font-extrabold text-skytrust">
+            <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>
+            Same-week appointments available
+          </div>
+          <h1 class="max-w-3xl font-display text-5xl font-bold leading-[1.03] text-ink sm:text-6xl lg:text-7xl">
+            Grooming days your pet can actually enjoy.
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg font-semibold leading-8 text-ink/75">
+            Gentle baths, tidy trims, nail care, and calm handling for dogs and cats. Our friendly groomers keep every visit bright, clean, and low-stress.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#booking" class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-[8px] bg-suncta px-6 py-4 text-base font-extrabold text-white shadow-lg shadow-orange-500/25 transition-colors duration-200 hover:bg-orange-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-suncta">
+              Book a grooming
+              <svg aria-hidden="true" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+            <a href="#services" class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-[8px] border border-skytrust/25 bg-white px-6 py-4 text-base font-extrabold text-ink transition-colors duration-200 hover:border-skytrust hover:text-skytrust focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-skytrust">
+              View services
+            </a>
+          </div>
+          <div class="mt-10 grid max-w-2xl grid-cols-3 gap-3">
+            <div class="rounded-[8px] bg-white/85 p-4 shadow-soft">
+              <p class="font-display text-3xl font-bold text-skytrust">4.9</p>
+              <p class="text-sm font-bold text-ink/70">review score</p>
+            </div>
+            <div class="rounded-[8px] bg-white/85 p-4 shadow-soft">
+              <p class="font-display text-3xl font-bold text-skytrust">35m</p>
+              <p class="text-sm font-bold text-ink/70">quick tidy-ups</p>
+            </div>
+            <div class="rounded-[8px] bg-white/85 p-4 shadow-soft">
+              <p class="font-display text-3xl font-bold text-skytrust">2k+</p>
+              <p class="text-sm font-bold text-ink/70">happy pets</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -left-3 top-8 hidden rounded-[8px] bg-lemon px-4 py-3 font-display font-bold text-ink shadow-soft md:block">Fresh coat, bright mood</div>
+          <img class="h-[440px] w-full rounded-[8px] object-cover shadow-soft sm:h-[560px]" src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1200&q=85" alt="Freshly groomed happy dog sitting in a bright room">
+          <div class="absolute -bottom-6 right-4 max-w-xs rounded-[8px] border border-white/80 bg-white p-4 shadow-soft">
+            <div class="flex items-center gap-3">
+              <img class="h-12 w-12 rounded-[8px] object-cover" src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=200&q=80" alt="Relaxed cat after grooming">
+              <div>
+                <p class="font-display text-lg font-bold">Cat-friendly rooms</p>
+                <p class="text-sm font-bold text-ink/65">Quiet tables, slower pace, zero rush.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-white px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="max-w-2xl">
+          <p class="font-display text-base font-bold text-suncta">Tail-wagging services</p>
+          <h2 class="mt-3 font-display text-4xl font-bold text-ink sm:text-5xl">Pick the polish level that fits today.</h2>
+        </div>
+        <div class="mt-10 grid gap-5 md:grid-cols-3">
+          <article class="rounded-[8px] border border-skytrust/15 bg-mist p-6 transition-shadow duration-200 hover:shadow-soft">
+            <div class="grid h-12 w-12 place-items-center rounded-[8px] bg-skytrust text-white">
+              <svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11h.01"></path><path d="M15 11h.01"></path><path d="M11 16h2"></path><path d="M19 8h.01"></path><path d="M5 8h.01"></path><path d="M7 20h10"></path><path d="M8 4h8l2 6v8H6v-8z"></path></svg>
+            </div>
+            <h3 class="mt-5 font-display text-2xl font-bold">Bath & Brush</h3>
+            <p class="mt-3 font-semibold leading-7 text-ink/70">Deep clean shampoo, blow dry, brushing, ear check, and a soft finishing spritz.</p>
+            <p class="mt-5 font-display text-2xl font-bold text-skytrust">From $45</p>
+          </article>
+          <article class="rounded-[8px] border-2 border-suncta bg-white p-6 shadow-soft">
+            <div class="grid h-12 w-12 place-items-center rounded-[8px] bg-suncta text-white">
+              <svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.12 15.88"></path><path d="M14.47 14.48 20 20"></path><path d="M8.12 8.12 12 12"></path></svg>
+            </div>
+            <h3 class="mt-5 font-display text-2xl font-bold">Full Groom</h3>
+            <p class="mt-3 font-semibold leading-7 text-ink/70">Everything in Bath & Brush plus breed-aware trim, sanitary tidy, paw pads, and nails.</p>
+            <p class="mt-5 font-display text-2xl font-bold text-suncta">From $78</p>
+          </article>
+          <article class="rounded-[8px] border border-skytrust/15 bg-mist p-6 transition-shadow duration-200 hover:shadow-soft">
+            <div class="grid h-12 w-12 place-items-center rounded-[8px] bg-mint text-ink">
+              <svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path></svg>
+            </div>
+            <h3 class="mt-5 font-display text-2xl font-bold">Puppy First Visit</h3>
+            <p class="mt-3 font-semibold leading-7 text-ink/70">A gentle intro with handling practice, mini bath, light trim, and lots of patient breaks.</p>
+            <p class="mt-5 font-display text-2xl font-bold text-skytrust">From $39</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="paw-pattern bg-mist px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.9fr_1.1fr]">
+        <div>
+          <p class="font-display text-base font-bold text-suncta">Loved by local pets</p>
+          <h2 class="mt-3 font-display text-4xl font-bold text-ink sm:text-5xl">Clean coats, calmer visits, happier people.</h2>
+          <p class="mt-5 text-lg font-semibold leading-8 text-ink/70">Every appointment includes a comfort check, clear pickup time, and grooming notes so you know exactly how the visit went.</p>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <figure class="rounded-[8px] bg-white p-6 shadow-soft">
+            <div class="flex gap-1 text-suncta" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <blockquote class="mt-4 font-semibold leading-7 text-ink/75">"My anxious terrier came home relaxed and adorable. The groomer explained everything and booked our next visit right away."</blockquote>
+            <figcaption class="mt-5 font-display font-bold">Maya R.</figcaption>
+          </figure>
+          <figure class="rounded-[8px] bg-white p-6 shadow-soft">
+            <div class="flex gap-1 text-suncta" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <blockquote class="mt-4 font-semibold leading-7 text-ink/75">"Easy online booking, cheerful staff, and the best nail trim our senior cat has ever had."</blockquote>
+            <figcaption class="mt-5 font-display font-bold">Theo L.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="bg-white px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.9fr_1.1fr]">
+        <div>
+          <p class="font-display text-base font-bold text-suncta">Booking CTA</p>
+          <h2 class="mt-3 font-display text-4xl font-bold text-ink sm:text-5xl">Reserve a fresh-start appointment.</h2>
+          <p class="mt-5 text-lg font-semibold leading-8 text-ink/70">Tell us about your pet and the service you want. We will confirm the best time and prep notes before the appointment.</p>
+          <div class="mt-8 rounded-[8px] bg-mist p-5">
+            <p class="font-display text-xl font-bold">Open Tuesday to Sunday</p>
+            <p class="mt-2 font-semibold text-ink/70">8:00 AM - 6:00 PM, with early drop-off available on request.</p>
+          </div>
+        </div>
+        <form class="rounded-[8px] border border-skytrust/15 bg-mist p-5 shadow-soft sm:p-7">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="block font-bold">
+              Your name
+              <input class="mt-2 w-full rounded-[8px] border border-skytrust/20 bg-white px-4 py-3 font-semibold text-ink outline-none transition-colors focus:border-suncta focus:ring-4 focus:ring-orange-200" type="text" name="name" placeholder="Alex Morgan" autocomplete="name">
+            </label>
+            <label class="block font-bold">
+              Phone
+              <input class="mt-2 w-full rounded-[8px] border border-skytrust/20 bg-white px-4 py-3 font-semibold text-ink outline-none transition-colors focus:border-suncta focus:ring-4 focus:ring-orange-200" type="tel" name="phone" placeholder="(555) 014-7280" autocomplete="tel">
+            </label>
+            <label class="block font-bold">
+              Pet name
+              <input class="mt-2 w-full rounded-[8px] border border-skytrust/20 bg-white px-4 py-3 font-semibold text-ink outline-none transition-colors focus:border-suncta focus:ring-4 focus:ring-orange-200" type="text" name="pet" placeholder="Biscuit">
+            </label>
+            <label class="block font-bold">
+              Service
+              <select class="mt-2 w-full cursor-pointer rounded-[8px] border border-skytrust/20 bg-white px-4 py-3 font-semibold text-ink outline-none transition-colors focus:border-suncta focus:ring-4 focus:ring-orange-200" name="service">
+                <option>Full Groom</option>
+                <option>Bath & Brush</option>
+                <option>Puppy First Visit</option>
+                <option>Nail trim</option>
+              </select>
+            </label>
+            <label class="block font-bold sm:col-span-2">
+              Preferred date
+              <input class="mt-2 w-full cursor-pointer rounded-[8px] border border-skytrust/20 bg-white px-4 py-3 font-semibold text-ink outline-none transition-colors focus:border-suncta focus:ring-4 focus:ring-orange-200" type="date" name="date">
+            </label>
+          </div>
+          <button class="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-[8px] bg-suncta px-6 py-4 font-extrabold text-white shadow-lg shadow-orange-500/25 transition-colors duration-200 hover:bg-orange-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-suncta" type="submit">
+            Request my appointment
+            <svg aria-hidden="true" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+          <p class="mt-4 text-center text-sm font-bold text-ink/60">No payment required to request a time.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-ink px-4 py-8 text-white sm:px-6 lg:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <p class="font-display text-xl font-bold">Paws & Polish</p>
+      <p class="font-semibold text-white/70">Friendly grooming for bright coats and calm visits.</p>
+    </div>
+  </footer>
+</body>
+</html>
